@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">split-that</string>
+    <string name="app_tagline">Order together. Split fairly.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_bills">Saved Bills</string>
+    <string name="nav_new_bill">New Bill</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_app_logo">split-that logo</string>
+    <string name="cd_hero_banner">Futuristic abstract background</string>
+    <string name="cd_empty_bills">No restaurant bills illustration</string>
+
+    <!-- Home Screen -->
+    <string name="home_badge">SMART BILL SPLITTER</string>
+    <string name="home_subtitle">Consolidate dishes for the waiter, track individual orders, and reconcile restaurant GST down to the last paisa.</string>
+    <string name="action_new_bill">New Bill</string>
+    <string name="action_new_bill_desc">Start a guided split with friends</string>
+    <string name="action_edit_bill">Edit a Bill</string>
+    <string name="action_edit_bill_empty_desc">Modify saved restaurant bills</string>
+    <string name="recent_bills_title">Recent Bills</string>
+    <string name="view_all">View all</string>
+    <string name="empty_bills_title">No restaurant bills yet</string>
+    <string name="empty_bills_desc">Create your first bill to record individual orders, group common dishes automatically, and split GST fairly.</string>
+    <string name="create_first_bill">Create First Bill</string>
+
+    <!-- Saved Bills -->
+    <string name="saved_bills_title">Saved Bills</string>
+    <string name="saved_bills_subtitle">Open any bill to add dishes, adjust quantities, or reconcile the final restaurant invoice.</string>
+    <string name="search_bills_placeholder">Search restaurant or participant...</string>
+    <string name="filter_all">All</string>
+    <string name="filter_draft">Draft</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_finalized">Finalized</string>
+    <string name="no_matching_bills">No bills match your search or filter.</string>
+    <string name="untitled_bill">Untitled Restaurant Bill</string>
+    <string name="delete_bill_title">Delete Bill?</string>
+    <string name="delete_bill_message">This permanently removes the bill and all individual order records from this device.</string>
+    <string name="confirm_delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="duplicate_bill">Duplicate bill</string>
+    <string name="delete_bill">Delete bill</string>
+
+    <!-- Workspace Steps -->
+    <string name="step_people">1. People</string>
+    <string name="step_orders">2. Orders</string>
+    <string name="step_pricing">3. Prices</string>
+    <string name="step_summary">4. GST</string>
+    <string name="save_bill">Save</string>
+    <string name="saved_confirmation">Saved</string>
+
+    <!-- Step 1: People -->
+    <string name="restaurant_name_label">Restaurant Name (Optional)</string>
+    <string name="restaurant_name_hint">e.g. Malabar Spice, Truffles</string>
+    <string name="bill_notes_label">Bill Notes (Optional)</string>
+    <string name="bill_notes_hint">e.g. Friday team dinner</string>
+    <string name="how_many_people">How many people are splitting this bill?</string>
+    <string name="how_many_people_desc">Enter a count to generate participant fields automatically.</string>
+    <string name="add_person">Add Person</string>
+    <string name="continue_to_orders">Continue to Food Orders</string>
+
+    <!-- Step 2: Orders -->
+    <string name="item_name_label">Food or Drink Item</string>
+    <string name="item_name_hint">e.g. Parotta, Mint Lime</string>
+    <string name="unit_price_optional">Unit ₹ (Opt.)</string>
+    <string name="add_item">Add Item</string>
+    <string name="quick_add_dish">Quick add shared dish:</string>
+    <string name="no_items_for_person">No items added for this participant yet.</string>
+    <string name="continue_to_pricing">Consolidated Order &amp; Pricing</string>
+
+    <!-- Step 3: Consolidated & Pricing -->
+    <string name="consolidated_title">Consolidated Waiter Order</string>
+    <string name="consolidated_desc">Identical items are grouped together while preserving exact individual ownership.</string>
+    <string name="total_units">Total Units</string>
+    <string name="food_subtotal">Food Subtotal</string>
+    <string name="shared_unit_price">Shared Unit ₹</string>
+    <string name="individual_subtotals_title">Individual Food Subtotals</string>
+    <string name="override_price_title">Individual Ownership &amp; Price Override</string>
+    <string name="continue_to_gst">GST &amp; Final Bill Summary</string>
+
+    <!-- Step 4: Final GST & Summary -->
+    <string name="final_invoice_title">Final Restaurant Invoice &amp; GST</string>
+    <string name="final_invoice_desc">Enter the actual restaurant bill total to detect GST or extra charges and reconcile rounding to ₹0.01.</string>
+    <string name="actual_final_amount_label">Actual Restaurant Final Amount (₹)</string>
+    <string name="manual_gst_label">Manual GST Amount (Optional, ₹)</string>
+    <string name="mark_finalized">Mark Finalized</string>
+    <string name="finalized_badge">Finalized</string>
+    <string name="confirm_charge_prompt">Confirm what this additional charge represents:</string>
+    <string name="split_method_label">Distribution Method</string>
+    <string name="split_equal">Equal Split</string>
+    <string name="split_proportional">Proportional</string>
+    <string name="individual_payments_title">Individual Payment Summary</string>
+    <string name="individual_payments_hint">Tap any person to inspect their itemized invoice and share details.</string>
+    <string name="copy_summary">Copy Summary</string>
+    <string name="copied">Copied!</string>
+    <string name="share_summary">Share</string>
+    <string name="reconciliation_exact">Matches Final Invoice Exactly</string>
+
+    <!-- Individual Invoice Sheet -->
+    <string name="individual_invoice_label">INDIVIDUAL INVOICE</string>
+    <string name="col_item">Item</string>
+    <string name="col_qty">Qty</string>
+    <string name="col_price">Price</string>
+    <string name="col_total">Total</string>
+    <string name="gst_share">GST Share</string>
+    <string name="final_payable">Final Payable</string>
+    <string name="copy_invoice">Copy Invoice</string>
+    <string name="share_invoice">Share Invoice</string>
+</resources>

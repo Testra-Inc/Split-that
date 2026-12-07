@@ -1,0 +1,6 @@
+{
+  "name": "split-that",
+  "description": "Order together. Split fairly. Smart restaurant bill splitting with item consolidation, individual itemized invoices, and exact GST reconciliation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
