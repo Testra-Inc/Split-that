@@ -64,6 +64,7 @@ When the final bill arrives, split-that compares the actual invoice total agains
 - Android (Kotlin, Jetpack Compose) <!-- adjust to what you used -->
 - On-device storage (Room / DataStore) <!-- adjust -->
 
-## License
+#### License & Copyright
+© 2026 TAPAN RAM L. All Rights Reserved.  
+This repository is publicly visible for portfolio and job application review only. Copying, modifying, distributing, or publishing this code without explicit written permission is strictly prohibited.
 
-[MIT](LICENSE) <!-- or your choice -->
